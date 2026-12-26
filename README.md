@@ -4,6 +4,8 @@ Condica records a meeting (Zoom, Teams, Google Meet, WhatsApp) on Windows 11: th
 screen, the other people and your own voice, into one video file. Open it,
 press Record, press Stop.
 
+*Condică* is Romanian for a register book.
+
 This repository holds only the installers and the update information the app
 checks. The code lives elsewhere.
 
